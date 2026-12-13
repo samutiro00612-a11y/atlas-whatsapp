@@ -1,0 +1,1 @@
+{"name":"atlas-vision-local","private":true,"type":"module","dependencies":{"@napi-rs/canvas":"^1.2.1","@tesseract.js-data/eng":"^1.0.0","@tesseract.js-data/por":"^1.0.0","fflate":"^0.8.3","tesseract.js":"^7.0.0","unpdf":"^2.2.3"}}
